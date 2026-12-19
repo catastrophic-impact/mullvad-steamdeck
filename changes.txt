@@ -1,0 +1,5 @@
+- Installer for the official Mullvad VPN app on SteamOS (read-only root): app in /opt, units in /etc, PATH via /etc/profile.d, launchers in the user's home.
+- Verifies the download's GPG signature against Mullvad's pinned key fingerprint.
+- Re-running updates: removes the old install first, keeps settings/login.
+- uninstall-mullvad.sh removes everything incl. shortcuts; --purge also removes settings.
+- Checks for a user password first and offers to set one; then asks for sudo itself (no "sudo" needed on the command line).
