@@ -3,3 +3,4 @@
 - Re-running updates: removes the old install first, keeps settings/login.
 - uninstall-mullvad.sh removes everything incl. shortcuts; --purge also removes settings.
 - Checks for a user password first and offers to set one; then asks for sudo itself (no "sudo" needed on the command line).
+- Added README.
